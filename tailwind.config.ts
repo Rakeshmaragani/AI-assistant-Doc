@@ -22,6 +22,13 @@ export default {
         code: ['monospace'],
       },
       colors: {
+        primary: '#00A8FF',
+        background: '#0D1117',
+        'background-light': '#F5F7FA',
+        surface: '#10141A',
+        'text-primary': '#FFFFFF',
+        'text-secondary': '#B8C2CC',
+
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {
